@@ -2,28 +2,34 @@
 
 🇺🇸 **English** · [🇧🇷 Português](#-olá-sou-o-daureo-)
 
-IT professional from Rio de Janeiro 🇧🇷, building websites, automations and digital marketing tools for small businesses.
+IT professional and sailor from Macaé, Rio de Janeiro 🇧🇷. I spent 6 years leading global IT — Azure, cybersecurity and cloud migration for a team across Brazil, the UK, the UAE and India — and now I build the tools I actually use at sea.
 
-- 👀 I'm interested in space exploration, sailing boats ⛵ and human development
-- 🛠️ These days I build **landing pages** with Astro + Tailwind and deploy on Vercel
-- ⚙️ I also automate business processes (social media, scheduling, finance) with **n8n** and AI
-- 📈 I run paid traffic and Meta Ads for clients through my agency, **Overlord**
-- 🎓 My older repos are what I studied: front-end (MDN, Frontend Mentor), React Native and systems design at FeMASS
-- 🌍 I work in Portuguese and English
+- ⛵ I run **Irmãos Coragem Sailing**: private sailing tours, sunset sails and crewed crossings out of Búzios. *Do mangue para os mares.*
+- 🌦️ I build **meteo-verifica**, a checker that scores weather forecast models against reality — GOES-19 satellite and INMET/METAR stations — because a forecast you can't trust is no good before a crossing.
+- 🧭 I modernize **OpenCPN for Android** and turn my GPX tracks into sailing films with **navegacao-animada**: camera following the bow, nautical HUD, soundtrack included.
+- ⚙️ I automate the business — social media cut bank, scheduling, finance — with GitHub Actions, n8n and AI. The rule is simple: *você veleja e filma; o sistema faz o resto.*
+- 📈 I run paid traffic and Meta Ads for clients through my agency, **Overlord**.
+- 🛠️ I also build landing pages with Astro + Tailwind, deployed on Vercel.
+- 🎓 My older repos are what I studied: front-end (MDN, Frontend Mentor), React Native and systems design at FeMASS.
+- 👀 I'm interested in sailing, weather, space exploration and human development.
+- 🌍 I work in Portuguese and English.
 - 📫 How to reach me? Twitter [@daureo](https://twitter.com/daureo)
 
 ---
 
 ### 🇧🇷 Olá, sou o Daureo 👋
 
-Profissional de TI no Rio de Janeiro, criando sites, automações e ferramentas de marketing digital para pequenas empresas.
+Profissional de TI e velejador de Macaé, Rio de Janeiro 🇧🇷. Passei 6 anos liderando TI global — Azure, cibersegurança e migração para a nuvem, com um time no Brasil, Reino Unido, Emirados Árabes e Índia — e hoje construo as ferramentas que eu mesmo uso no mar.
 
-- 👀 Me interesso por exploração espacial, veleiros ⛵ e desenvolvimento humano
-- 🛠️ Hoje desenvolvo **landing pages** com Astro + Tailwind e publico na Vercel
-- ⚙️ Também automatizo processos de negócio (redes sociais, agenda, financeiro) com **n8n** e IA
-- 📈 Faço gestão de tráfego pago e Meta Ads para clientes pela minha agência, **Overlord**
-- 🎓 Meus repositórios mais antigos são dos meus estudos: front-end (MDN, Frontend Mentor), React Native e projeto de sistemas na FeMASS
-- 🌍 Trabalho em português e inglês
+- ⛵ Toco a **Irmãos Coragem Sailing**: passeios privativos de veleiro, Sunset Sail e travessias com tripulação saindo de Búzios. *Do mangue para os mares.*
+- 🌦️ Construo o **meteo-verifica**, que avalia modelos de previsão do tempo contra a realidade — satélite GOES-19 e estações INMET/METAR — porque previsão em que não dá para confiar não serve antes de uma travessia.
+- 🧭 Modernizo o **OpenCPN para Android** e transformo minhas trilhas GPX em filmes de vela com o **navegacao-animada**: câmera acompanhando a proa, HUD náutico e trilha sonora.
+- ⚙️ Automatizo o negócio — banco de cortes para redes sociais, agenda, financeiro — com GitHub Actions, n8n e IA. A regra é simples: *você veleja e filma; o sistema faz o resto.*
+- 📈 Faço gestão de tráfego pago e Meta Ads para clientes pela minha agência, **Overlord**.
+- 🛠️ Também construo landing pages com Astro + Tailwind, publicadas na Vercel.
+- 🎓 Meus repositórios mais antigos são dos meus estudos: front-end (MDN, Frontend Mentor), React Native e projeto de sistemas na FeMASS.
+- 👀 Me interesso por vela, tempo, exploração espacial e desenvolvimento humano.
+- 🌍 Trabalho em português e inglês.
 - 📫 Como falar comigo? Twitter [@daureo](https://twitter.com/daureo)
 
 <!--
